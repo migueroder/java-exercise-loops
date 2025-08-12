@@ -1,10 +1,14 @@
 package dev.miguel;
+import java.util.List;
 
-/**
- * Hello world!
- */
 public class App {
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        TablaMultiplicar tablaMultiplicar = new TablaMultiplicar();
+        int numero = 7; 
+        List<String> tabla = tablaMultiplicar.generarTabla(numero);
+        System.out.println("Tabla de multiplicar del " + numero + ":");
+        for (String linea : tabla) {
+            System.out.println(linea);
+        }
     }
 }
